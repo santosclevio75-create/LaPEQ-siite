@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>LaPEQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <aside class="sidebar">
+    <h2>LaPEQ</h2>
+    <button onclick="showTab('exp')">🧪 Experimentos</button>
+    <button onclick="showTab('admin')">⚙️ Admin</button>
+  </aside>
+
+  <main>
+
+    <section id="exp" class="tab">
+      <h1>Experimentos</h1>
+      <div id="lista" class="grid"></div>
+    </section>
+
+    <section id="admin" class="tab">
+      <h1>Painel Admin</h1>
+
+      <input id="titulo" placeholder="Título">
+      <input id="categoria" placeholder="Categoria">
+
+      <textarea id="problema" placeholder="Problema investigativo"></textarea>
+      <textarea id="objetivo" placeholder="Objetivo"></textarea>
+
+      <input id="tempo" placeholder="Tempo estimado">
+
+      <textarea id="materiais" placeholder="Materiais"></textarea>
+      <textarea id="procedimento" placeholder="Procedimento"></textarea>
+
+      <textarea id="explicacao" placeholder="Como a ciência explica"></textarea>
+
+      <input id="midia" placeholder="Link da imagem ou vídeo">
+
+      <textarea id="aplicacao" placeholder="Aplicação no cotidiano"></textarea>
+
+      <textarea id="epis" placeholder="EPIs"></textarea>
+      <textarea id="riscos" placeholder="Riscos"></textarea>
+
+      <button onclick="add()">Salvar Experimento</button>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
